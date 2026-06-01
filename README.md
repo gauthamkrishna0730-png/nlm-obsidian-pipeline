@@ -89,3 +89,4 @@ Each note has 6 sections:
 
 - Parapsoriasis
 - Lichen Sclerosus et Atrophicus
+- Bacterial Vaginosis
